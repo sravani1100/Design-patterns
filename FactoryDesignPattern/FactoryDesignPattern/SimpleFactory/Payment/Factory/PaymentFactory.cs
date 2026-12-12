@@ -1,7 +1,7 @@
-﻿using FactoryDesignPattern.Payment.Class;
-using FactoryDesignPattern.Payment.Interface;
+﻿using FactoryDesignPattern.SimpleFactory.Payment.Class;
+using FactoryDesignPattern.SimpleFactory.Payment.Interface;
 
-namespace FactoryDesignPattern.Payment.Factory;
+namespace FactoryDesignPattern.SimpleFactory.Payment.Factory;
 
 public class PaymentFactory
 {

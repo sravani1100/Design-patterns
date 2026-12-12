@@ -1,7 +1,8 @@
-﻿using FactoryDesignPattern.Notification.Classes;
-using FactoryDesignPattern.Notification.Interfaces;
+﻿
+using FactoryDesignPattern.SimpleFactory.Notification.Classes;
+using FactoryDesignPattern.SimpleFactory.Notification.Interfaces;
 
-namespace FactoryDesignPattern.Notification.Factory;
+namespace FactoryDesignPattern.SimpleFactory.Notification.Factory;
 
 public class NotificationFactory
 {

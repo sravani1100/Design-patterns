@@ -1,4 +1,4 @@
-﻿namespace FactoryDesignPattern.Payment.Interface;
+﻿namespace FactoryDesignPattern.FactoryMethod.Interface;
 
 public interface IPayment
 {

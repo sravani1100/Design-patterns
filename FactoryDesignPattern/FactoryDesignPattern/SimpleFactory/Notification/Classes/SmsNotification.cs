@@ -1,6 +1,6 @@
-﻿using FactoryDesignPattern.Notification.Interfaces;
+﻿using FactoryDesignPattern.SimpleFactory.Notification.Interfaces;
 
-namespace FactoryDesignPattern.Notification.Classes;
+namespace FactoryDesignPattern.SimpleFactory.Notification.Classes;
 
 public class SmsNotification : INotification
 {

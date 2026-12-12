@@ -1,6 +1,6 @@
-﻿using FactoryDesignPattern.Payment.Interface;
+﻿using FactoryDesignPattern.FactoryMethod.Interface;
 
-namespace FactoryDesignPattern.Payment.Class;
+namespace FactoryDesignPattern.FactoryMethod.Class;
 
 public class NetBankingPayment : IPayment
 {

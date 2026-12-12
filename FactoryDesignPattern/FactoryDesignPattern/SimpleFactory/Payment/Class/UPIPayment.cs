@@ -1,6 +1,6 @@
-﻿using FactoryDesignPattern.Payment.Interface;
+﻿using FactoryDesignPattern.SimpleFactory.Payment.Interface;
 
-namespace FactoryDesignPattern.Payment.Class;
+namespace FactoryDesignPattern.SimpleFactory.Payment.Class;
 
 public class UPIPayment : IPayment
 {
