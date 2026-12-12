@@ -31,7 +31,11 @@ using FactoryDesignPattern.FactoryMethod.Factory.Abstract;
 using FactoryDesignPattern.FactoryMethod.Factory.Class;
 using FactoryDesignPattern.FactoryMethod.Interface;
 
-PaymentCreator paymentCreator = new UPIPaymentCreator();
-IPayment payment = paymentCreator.CreatePayment();
-payment.Pay(300);
+//PaymentCreator paymentCreator = new UPIPaymentCreator();
+//IPayment payment = paymentCreator.CreatePayment();
+//payment.Pay(300);
+
+//Template method
+PaymentCreator paymentCreator = new CreditCardPaymentCreator();
+paymentCreator.ProcessPayment(500);
 
