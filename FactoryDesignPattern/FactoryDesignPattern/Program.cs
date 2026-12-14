@@ -27,15 +27,27 @@
 
 
 //Factory Method
-using FactoryDesignPattern.FactoryMethod.Factory.Abstract;
-using FactoryDesignPattern.FactoryMethod.Factory.Class;
-using FactoryDesignPattern.FactoryMethod.Interface;
+//using FactoryDesignPattern.FactoryMethod.Factory.Abstract;
+//using FactoryDesignPattern.FactoryMethod.Factory.Class;
+//using FactoryDesignPattern.FactoryMethod.Interface;
 
 //PaymentCreator paymentCreator = new UPIPaymentCreator();
 //IPayment payment = paymentCreator.CreatePayment();
 //payment.Pay(300);
 
 //Template method
-PaymentCreator paymentCreator = new CreditCardPaymentCreator();
-paymentCreator.ProcessPayment(500);
+//PaymentCreator paymentCreator = new CreditCardPaymentCreator();
+//paymentCreator.ProcessPayment(500);
+
+
+//Abstract Factory
+using FactoryDesignPattern.AbstractFactory.Factory;
+using FactoryDesignPattern.AbstractFactory.Interface;
+
+IDatabaseFactory factory = new SqlDatabaseFactory();
+IDbConnection connection = factory.CreateConnection();
+IDbCommand command = factory.CreateCommand();
+
+connection.Connect();
+command.Execute();
 
